@@ -475,10 +475,18 @@
         } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         /* =====================================================================
-         * 1. KHỞI TẠO FIREBASE AN TOÀN
+         * 1. KHỞI TẠO FIREBASE VỚI CẤU HÌNH CỦA BẠN
          * ===================================================================== */
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
-        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const appId = 'toan-lop-5-7f120';
+        const firebaseConfig = {
+            apiKey: "AIzaSyBO4Hg78sVUMr8-zR1bil4MnXyOi7GvZsA",
+            authDomain: "toan-lop-5-7f120.firebaseapp.com",
+            projectId: "toan-lop-5-7f120",
+            storageBucket: "toan-lop-5-7f120.firebasestorage.app",
+            messagingSenderId: "525966991411",
+            appId: "1:525966991411:web:87b855de34ef98b6c3c346",
+            measurementId: "G-F9LQWR6CF2"
+        };
 
         let app = null, auth = null, db = null;
         let currentUser = null;
